@@ -10,6 +10,10 @@ export default function Home() {
         Learning Git and GitHub!
       </p>
 
+      <h1 className="text-4xl font-bold text-green-600">
+        Welcome to My Development Branch
+      </h1>
+
       <button className="mt-6 rounded-lg bg-blue-600 px-6 py-3 text-white">
         Get Started
       </button>
